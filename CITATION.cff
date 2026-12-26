@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Inverse design of power splitters with a neural network"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Alagappan"
+      given-names: "G."
+    - family-names: "Png"
+      given-names: "C. E."
+  title: "Deep learning accelerated discovery of photonic power dividers"
+  journal: "Nanophotonics"
+  volume: 12
+  start: "1255"
+  year: 2023
+  doi: "10.1515/nanoph-2022-0715"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Ong"
+        given-names: "J. R."
+      - family-names: "Yang"
+        given-names: "Z."
+      - family-names: "Ang"
+        given-names: "T. Y. L."
+      - family-names: "Zhao"
+        given-names: "W."
+      - family-names: "Jiang"
+        given-names: "Y."
+      - family-names: "Zhang"
+        given-names: "W."
+      - family-names: "Png"
+        given-names: "C. E."
+    title: "Leveraging AI in Photonics and Beyond"
+    journal: "Photonics"
+    volume: 9
+    start: "75"
+    year: 2022
+    doi: "10.3390/photonics9020075"
